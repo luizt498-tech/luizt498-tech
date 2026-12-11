@@ -17,6 +17,12 @@ Every project lives in its own repository. Names follow one pattern:
 | `cfc-crm` | Patient relationship / leads system |
 | `cfc-hub` | Internal hub |
 
+## CannaCare Wellness (client)
+
+| Repository | What it is |
+|---|---|
+| `cannacare-app` | Clinic app: staff side, booking page, patient portal, MMUR Registry. Hosted on CannaCare's own Cloudflare. |
+
 ## Naming rules
 
 - `template-...` for starting points that get copied
